@@ -1,0 +1,20 @@
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+
+# Temporary files
+*.tmp
+*.log
+
+# Cloned repositories (optional, uncomment if you don't want to track them)
+# SDWebImage-repo/
+# kubernetes-repo/
+
